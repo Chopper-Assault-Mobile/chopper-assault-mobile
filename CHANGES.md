@@ -3,6 +3,8 @@
 Chopper Assault Mobile is a modified version of *Heli Attack 3* (2005). This file lists the changes,
 as the GNU General Public License asks. All of them were made in 2026.
 
+Current version: **1.0** (22 December 2026).
+
 ## Unchanged
 
 Weapons, damage, reload times, enemies, bosses, waves, level layouts, scoring, art, music and sounds.
