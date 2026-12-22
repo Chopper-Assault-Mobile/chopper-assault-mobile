@@ -11,7 +11,7 @@
     "sync": "npm run build && cap sync",
     "playtest": "vite build --mode playtest --outDir dist-playtest && vite preview --outDir dist-playtest --host --port 5174 --strictPort",
     "playtest:ios": "vite build --mode playtest && cap copy ios",
-    "icons": "python3 ../tools/make_logo.py"
+    "icons": "python3 ../tools/make_logo.py && python3 ../tools/make_icons.py --use 31-chosen"
   },
   "dependencies": {
     "@capacitor/app": "^8.1.2",

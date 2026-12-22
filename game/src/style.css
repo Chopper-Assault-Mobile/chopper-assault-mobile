@@ -556,10 +556,10 @@ body.silent .plate.mute {
   position: absolute;
   left: calc(env(safe-area-inset-left) + var(--u) * 6);
   top: calc(env(safe-area-inset-top) + var(--u) * 5);
-  width: calc(var(--u) * 90);
+  width: calc(var(--u) * 94);
   height: auto;
   image-rendering: auto;
-  box-shadow: 0 calc(var(--u) * 2) calc(var(--u) * 6) rgba(0, 0, 0, 0.35);
+  filter: drop-shadow(0 calc(var(--u) * 1.5) calc(var(--u) * 2.5) rgba(0, 0, 0, 0.45));
 }
 
 .m-player {

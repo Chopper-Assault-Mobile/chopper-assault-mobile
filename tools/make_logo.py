@@ -1,14 +1,15 @@
 """Draws the game's logo and everything made from it, and puts each in its place:
-the logo in the menus, the mark on the five level folders and the "level complete" banner, the app icon and the launch screens.
+the logo in the menus, the mark on the five level folders and the "level complete" banner, and the launch screens.
 
 Run:  python3 tools/make_logo.py        (nothing to install)
 
-Drawn for Chopper Assault Mobile, in the colours and the two-block layout of the original game's
-logo: a helicopter seen head-on over the name, and one from the side on green.
-The master icon is game/resources/icon.png.
+The logo is the name in straight letters (make_title.py). The mark on the folders and the
+banner is a helicopter seen head-on, in the colours of the original game's menus.
+The app icon is made by make_icons.py --use 31-chosen (master: game/resources/icon.png).
 """
 import os
 
+from make_title import title
 from pixels import bigger, canvas, disc, fit, paste, poly, read, rect, write
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -94,31 +95,6 @@ def from_side(colour, glass):
     return img
 
 
-# ------------------------------------------------------------------ the logo
-def logo():
-    img = canvas(188, 122, BLACK)
-    rect(img, 94, 0, 188, 122, GREEN)
-    paste(img, head_on(68, 54, PALE, BLACK), 13, 12)
-    word(img, "CHOPPER", 6, 73, PALE)
-    word(img, "ASSAULT", 6, 95, PALE)
-    paste(img, from_side(BLACK, GREEN), 100, 14)
-    word(img, "MOBILE", 106, 95, BLACK)
-    return img
-
-
-def icon():
-    """128 x 128, so that it enlarges to 1024 in whole pixels. The mark across the logo's two blocks,
-    in the other block's colour on each side. No lettering: it could not be read that small."""
-    img = canvas(128, 128, BLACK)
-    rect(img, 64, 0, 128, 128, GREEN)
-    mark = head_on(104, 83, PALE, (0, 0, 0, 0))
-    for y, row in enumerate(mark):
-        for x, p in enumerate(row):
-            if p[3]:
-                img[22 + y][12 + x] = PALE if 12 + x < 64 else BLACK
-    return img
-
-
 # ------------------------------------------------------------------ the level folders
 # The original's folders carry its logo, printed as a darker green. It is lifted off and the new mark
 # printed in its place. Each folder: where the old print is, and where the new mark goes (x, y, width).
@@ -175,8 +151,10 @@ def level_complete(originals):
 # ------------------------------------------------------------------ putting everything in its place
 def launch(size, width):
     """The logo in the middle of a dark screen, in whole pixels where it comes out close enough."""
-    k = max(1, round(width / 188))
-    pic = bigger(logo(), k) if abs(k * 188 - width) <= width * 0.25 else fit(logo(), width, round(width * 122 / 188))
+    name = [[tuple(round(p[i] * p[3] / 255 + DARK[i] * (1 - p[3] / 255)) for i in range(3)) + (255,) for p in r] for r in title()]
+    wide = len(name[0])
+    k = max(1, round(width / wide))
+    pic = bigger(name, k) if abs(k * wide - width) <= width * 0.25 else fit(name, width, round(width * len(name) / wide))
     w, h = size
     img = [[DARK] * w] * h
     top, left = (h - len(pic)) // 2, (w - len(pic[0])) // 2
@@ -189,33 +167,15 @@ def launch(size, width):
 
 
 def main():
-    write(os.path.join(UI, "logo.png"), bigger(logo(), 4), alpha=False)
+    write(os.path.join(UI, "logo.png"), bigger(title(), 8))
     originals = os.path.join(ROOT, "extracted", "media", "ui_original")
     for name in FOLDERS:
         write(os.path.join(UI, f"zone_{name}.png"), folder(name, originals))
     write(os.path.join(UI, "..", "img", "levelcomplete.png"), level_complete(originals))
 
-    small = icon()
-    big = bigger(small, 8)
-    os.makedirs(os.path.join(GAME, "resources"), exist_ok=True)
-    write(os.path.join(GAME, "resources", "icon.png"), big, alpha=False)
-    write(os.path.join(IOS, "AppIcon.appiconset", "AppIcon-512@2x.png"), big, alpha=False)
     for n in ("", "-1", "-2"):
-        write(os.path.join(IOS, "Splash.imageset", f"splash-2732x2732{n}.png"), launch((2732, 2732), 752), alpha=False)
+        write(os.path.join(IOS, "Splash.imageset", f"splash-2732x2732{n}.png"), launch((2732, 2732), 940), alpha=False)
 
-    for name, k in {"mdpi": 1, "hdpi": 1.5, "xhdpi": 2, "xxhdpi": 3, "xxxhdpi": 4}.items():
-        folder_ = os.path.join(ANDROID, f"mipmap-{name}")
-        px = round(48 * k)
-        write(os.path.join(folder_, "ic_launcher.png"), fit(small, px, px))
-        ring = canvas(px * 4, px * 4)
-        disc(ring, px * 2, px * 2, px * 2, DARK)
-        inner = round(px * 4 * 0.66)
-        paste(ring, fit(small, inner, inner), (px * 4 - inner) // 2, (px * 4 - inner) // 2)
-        write(os.path.join(folder_, "ic_launcher_round.png"), fit(ring, px, px))
-        fg, art = round(108 * k), round(108 * k * 0.46)
-        front = canvas(fg, fg)
-        paste(front, fit(small, art, art), (fg - art) // 2, (fg - art) // 2)
-        write(os.path.join(folder_, "ic_launcher_foreground.png"), front)
     for name in sorted(os.listdir(ANDROID)):
         path = os.path.join(ANDROID, name, "splash.png")
         if name.startswith("drawable") and os.path.exists(path):
@@ -223,7 +183,7 @@ def main():
                 head = f.read(24)
             size = (int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big"))
             write(path, launch(size, round(min(size) * 0.5)), alpha=False)
-    print("logo, level folders, icons and launch screens written")
+    print("logo, level folders and launch screens written")
 
 
 if __name__ == "__main__":
