@@ -1,0 +1,32 @@
+{
+  "name": "chopper-assault-mobile",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "node scripts/licences.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "typecheck": "tsc --noEmit",
+    "sync": "npm run build && cap sync",
+    "playtest": "vite build --mode playtest --outDir dist-playtest && vite preview --outDir dist-playtest --host --port 5174 --strictPort",
+    "playtest:ios": "vite build --mode playtest && cap copy ios",
+    "icons": "python3 ../tools/make_logo.py"
+  },
+  "dependencies": {
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/haptics": "^8.0.2",
+    "@capacitor/preferences": "^8.0.1",
+    "@capgo/native-purchases": "^8.11.0",
+    "@fontsource/pixelify-sans": "^5.3.0",
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/ios": "^8.6.3",
+    "typescript": "^5.9.0",
+    "vite": "^8.4.0"
+  }
+}

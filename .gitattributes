@@ -1,0 +1,18 @@
+# Line endings: this project is edited on Windows but built on Linux and Mac machines.
+* text=auto
+
+# Scripts that must keep Unix line endings to run on the build machines
+gradlew text eol=lf
+*.sh text eol=lf
+# ...and Windows ones that must keep Windows line endings
+*.bat text eol=crlf
+
+# Never treat these as text
+*.png binary
+*.jpg binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.m4a binary
+*.woff2 binary
+*.jar binary

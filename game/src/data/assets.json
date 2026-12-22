@@ -1,0 +1,1640 @@
+{
+ "tiles": {
+  "trainingTiles": {
+   "frames": 76,
+   "size": 34,
+   "spacing": 2
+  },
+  "snowTiles": {
+   "frames": 126,
+   "size": 34,
+   "spacing": 2
+  },
+  "jungleTiles": {
+   "frames": 124,
+   "size": 34,
+   "spacing": 2
+  },
+  "canyonTiles": {
+   "frames": 138,
+   "size": 34,
+   "spacing": 2
+  }
+ },
+ "img": {
+  "torso0": {
+   "w": 32,
+   "h": 48,
+   "ext": "png"
+  },
+  "torso1": {
+   "w": 32,
+   "h": 48,
+   "ext": "png"
+  },
+  "torso2": {
+   "w": 32,
+   "h": 48,
+   "ext": "png"
+  },
+  "torso3": {
+   "w": 32,
+   "h": 48,
+   "ext": "png"
+  },
+  "torso4": {
+   "w": 32,
+   "h": 48,
+   "ext": "png"
+  },
+  "torso5": {
+   "w": 32,
+   "h": 48,
+   "ext": "png"
+  },
+  "torso6": {
+   "w": 32,
+   "h": 48,
+   "ext": "png"
+  },
+  "torso7": {
+   "w": 32,
+   "h": 48,
+   "ext": "png"
+  },
+  "legs_idle": {
+   "w": 32,
+   "h": 48,
+   "ext": "png"
+  },
+  "legs_crouch": {
+   "w": 32,
+   "h": 48,
+   "ext": "png"
+  },
+  "legs_jump": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "legs_climb0": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "legs_climb1": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "legs_climb2": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "legs_run0": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "legs_run1": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "legs_run2": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "legs_run3": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "legs_run4": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "legs_run5": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "legs_run6": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "legs_run7": {
+   "w": 32,
+   "h": 56,
+   "ext": "png"
+  },
+  "gun_machinegun": {
+   "w": 45,
+   "h": 18,
+   "ext": "png"
+  },
+  "gun_shotgun0": {
+   "w": 45,
+   "h": 18,
+   "ext": "png"
+  },
+  "gun_shotgun1": {
+   "w": 45,
+   "h": 18,
+   "ext": "png"
+  },
+  "gun_pistol": {
+   "w": 34,
+   "h": 15,
+   "ext": "png"
+  },
+  "gun_knife": {
+   "w": 36,
+   "h": 27,
+   "ext": "png"
+  },
+  "gun_uzi": {
+   "w": 32,
+   "h": 25,
+   "ext": "png"
+  },
+  "gun_grenade0": {
+   "w": 34,
+   "h": 50,
+   "ext": "png"
+  },
+  "gun_grenade1": {
+   "w": 34,
+   "h": 50,
+   "ext": "png"
+  },
+  "gun_doubleshotgun0": {
+   "w": 47,
+   "h": 24,
+   "ext": "png"
+  },
+  "gun_doubleshotgun1": {
+   "w": 47,
+   "h": 24,
+   "ext": "png"
+  },
+  "gun_minigun": {
+   "w": 58,
+   "h": 24,
+   "ext": "png"
+  },
+  "gun_rocketlauncher": {
+   "w": 59,
+   "h": 28,
+   "ext": "png"
+  },
+  "gun_flamethrower": {
+   "w": 56,
+   "h": 25,
+   "ext": "png"
+  },
+  "gun_rpg": {
+   "w": 56,
+   "h": 28,
+   "ext": "png"
+  },
+  "gun_grenadelauncher": {
+   "w": 44,
+   "h": 24,
+   "ext": "png"
+  },
+  "gun_railgun": {
+   "w": 57,
+   "h": 31,
+   "ext": "png"
+  },
+  "gun_abomb": {
+   "w": 59,
+   "h": 42,
+   "ext": "png"
+  },
+  "gun_shotgunrockets0": {
+   "w": 47,
+   "h": 24,
+   "ext": "png"
+  },
+  "gun_shotgunrockets1": {
+   "w": 47,
+   "h": 24,
+   "ext": "png"
+  },
+  "gun_seekerlauncher": {
+   "w": 59,
+   "h": 31,
+   "ext": "png"
+  },
+  "gun_drunkenlauncher": {
+   "w": 64,
+   "h": 30,
+   "ext": "png"
+  },
+  "gun_guidedlauncher": {
+   "w": 59,
+   "h": 32,
+   "ext": "png"
+  },
+  "gun_sparkplug": {
+   "w": 46,
+   "h": 22,
+   "ext": "png"
+  },
+  "gun_blackhole": {
+   "w": 80,
+   "h": 46,
+   "ext": "png"
+  },
+  "gun_airstrike": {
+   "w": 34,
+   "h": 21,
+   "ext": "png"
+  },
+  "gun_bow0": {
+   "w": 36,
+   "h": 51,
+   "ext": "png"
+  },
+  "gun_bow1": {
+   "w": 36,
+   "h": 51,
+   "ext": "png"
+  },
+  "gun_sniper": {
+   "w": 64,
+   "h": 24,
+   "ext": "png"
+  },
+  "gun_laserrifle": {
+   "w": 56,
+   "h": 24,
+   "ext": "png"
+  },
+  "gun_laserauto": {
+   "w": 62,
+   "h": 25,
+   "ext": "png"
+  },
+  "gun_lasershotgun0": {
+   "w": 57,
+   "h": 30,
+   "ext": "png"
+  },
+  "gun_lasershotgun1": {
+   "w": 57,
+   "h": 30,
+   "ext": "png"
+  },
+  "gun_taser": {
+   "w": 47,
+   "h": 24,
+   "ext": "png"
+  },
+  "gun_flak": {
+   "w": 47,
+   "h": 24,
+   "ext": "png"
+  },
+  "gun_goo": {
+   "w": 39,
+   "h": 28,
+   "ext": "png"
+  },
+  "gun_bladerang": {
+   "w": 44,
+   "h": 24,
+   "ext": "png"
+  },
+  "gun_anytime": {
+   "w": 64,
+   "h": 38,
+   "ext": "png"
+  },
+  "gun_soundgun": {
+   "w": 59,
+   "h": 38,
+   "ext": "png"
+  },
+  "plain_knife": {
+   "w": 36,
+   "h": 27,
+   "ext": "png"
+  },
+  "plain_bow": {
+   "w": 36,
+   "h": 53,
+   "ext": "png"
+  },
+  "plain_grenade": {
+   "w": 15,
+   "h": 15,
+   "ext": "png"
+  },
+  "plain_pistol": {
+   "w": 34,
+   "h": 15,
+   "ext": "png"
+  },
+  "plain_machinegun": {
+   "w": 45,
+   "h": 18,
+   "ext": "png"
+  },
+  "plain_uzi": {
+   "w": 32,
+   "h": 25,
+   "ext": "png"
+  },
+  "plain_minigun": {
+   "w": 58,
+   "h": 24,
+   "ext": "png"
+  },
+  "plain_shotgun": {
+   "w": 45,
+   "h": 18,
+   "ext": "png"
+  },
+  "plain_doubleshotgun": {
+   "w": 47,
+   "h": 24,
+   "ext": "png"
+  },
+  "plain_sniper": {
+   "w": 64,
+   "h": 24,
+   "ext": "png"
+  },
+  "plain_grenadelauncher": {
+   "w": 44,
+   "h": 24,
+   "ext": "png"
+  },
+  "plain_rpg": {
+   "w": 56,
+   "h": 28,
+   "ext": "png"
+  },
+  "plain_rocketlauncher": {
+   "w": 59,
+   "h": 28,
+   "ext": "png"
+  },
+  "plain_seekerlauncher": {
+   "w": 59,
+   "h": 31,
+   "ext": "png"
+  },
+  "plain_drunkenlauncher": {
+   "w": 64,
+   "h": 30,
+   "ext": "png"
+  },
+  "plain_guidedlauncher": {
+   "w": 59,
+   "h": 32,
+   "ext": "png"
+  },
+  "plain_flak": {
+   "w": 47,
+   "h": 24,
+   "ext": "png"
+  },
+  "plain_shotgunrockets": {
+   "w": 47,
+   "h": 24,
+   "ext": "png"
+  },
+  "plain_flamethrower": {
+   "w": 56,
+   "h": 25,
+   "ext": "png"
+  },
+  "plain_sparkplug": {
+   "w": 46,
+   "h": 22,
+   "ext": "png"
+  },
+  "plain_goo": {
+   "w": 39,
+   "h": 28,
+   "ext": "png"
+  },
+  "plain_bladerang": {
+   "w": 44,
+   "h": 24,
+   "ext": "png"
+  },
+  "plain_laserrifle": {
+   "w": 56,
+   "h": 24,
+   "ext": "png"
+  },
+  "plain_laserauto": {
+   "w": 62,
+   "h": 25,
+   "ext": "png"
+  },
+  "plain_lasershotgun": {
+   "w": 57,
+   "h": 30,
+   "ext": "png"
+  },
+  "plain_railgun": {
+   "w": 57,
+   "h": 31,
+   "ext": "png"
+  },
+  "plain_anytime": {
+   "w": 64,
+   "h": 38,
+   "ext": "png"
+  },
+  "plain_airstrike": {
+   "w": 34,
+   "h": 21,
+   "ext": "png"
+  },
+  "plain_taser": {
+   "w": 47,
+   "h": 24,
+   "ext": "png"
+  },
+  "plain_soundgun": {
+   "w": 59,
+   "h": 38,
+   "ext": "png"
+  },
+  "plain_abomb": {
+   "w": 59,
+   "h": 42,
+   "ext": "png"
+  },
+  "plain_blackhole": {
+   "w": 80,
+   "h": 46,
+   "ext": "png"
+  },
+  "bullet": {
+   "w": 10,
+   "h": 10,
+   "ext": "png"
+  },
+  "enemy_bullet": {
+   "w": 10,
+   "h": 10,
+   "ext": "png"
+  },
+  "brass_shotgun": {
+   "w": 8,
+   "h": 8,
+   "ext": "png"
+  },
+  "brass_bullet": {
+   "w": 8,
+   "h": 8,
+   "ext": "png"
+  },
+  "brass_rocket": {
+   "w": 21,
+   "h": 15,
+   "ext": "png"
+  },
+  "smoke": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "grenade": {
+   "w": 19,
+   "h": 11,
+   "ext": "png"
+  },
+  "muzzle1": {
+   "w": 22,
+   "h": 12,
+   "ext": "png"
+  },
+  "muzzle2": {
+   "w": 22,
+   "h": 17,
+   "ext": "png"
+  },
+  "muzzle3": {
+   "w": 43,
+   "h": 40,
+   "ext": "png"
+  },
+  "muzzle4": {
+   "w": 43,
+   "h": 41,
+   "ext": "png"
+  },
+  "muzzle5": {
+   "w": 40,
+   "h": 46,
+   "ext": "png"
+  },
+  "muzzle6": {
+   "w": 71,
+   "h": 60,
+   "ext": "png"
+  },
+  "muzzle7": {
+   "w": 22,
+   "h": 12,
+   "ext": "png"
+  },
+  "muzzle8": {
+   "w": 22,
+   "h": 22,
+   "ext": "png"
+  },
+  "muzzle9": {
+   "w": 59,
+   "h": 46,
+   "ext": "png"
+  },
+  "muzzle10": {
+   "w": 49,
+   "h": 34,
+   "ext": "png"
+  },
+  "muzzle11": {
+   "w": 39,
+   "h": 32,
+   "ext": "png"
+  },
+  "muzzle12": {
+   "w": 59,
+   "h": 62,
+   "ext": "png"
+  },
+  "muzzle13": {
+   "w": 48,
+   "h": 29,
+   "ext": "png"
+  },
+  "muzzle14": {
+   "w": 54,
+   "h": 42,
+   "ext": "png"
+  },
+  "muzzle15": {
+   "w": 48,
+   "h": 41,
+   "ext": "png"
+  },
+  "muzzle16": {
+   "w": 20,
+   "h": 17,
+   "ext": "png"
+  },
+  "muzzle17": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "muzzle18": {
+   "w": 35,
+   "h": 48,
+   "ext": "png"
+  },
+  "shard0": {
+   "w": 24,
+   "h": 19,
+   "ext": "png"
+  },
+  "shard1": {
+   "w": 17,
+   "h": 21,
+   "ext": "png"
+  },
+  "shard2": {
+   "w": 14,
+   "h": 11,
+   "ext": "png"
+  },
+  "shard3": {
+   "w": 10,
+   "h": 24,
+   "ext": "png"
+  },
+  "target0": {
+   "w": 34,
+   "h": 34,
+   "ext": "png"
+  },
+  "target1": {
+   "w": 34,
+   "h": 34,
+   "ext": "png"
+  },
+  "target2": {
+   "w": 34,
+   "h": 34,
+   "ext": "png"
+  },
+  "target3": {
+   "w": 34,
+   "h": 34,
+   "ext": "png"
+  },
+  "target4": {
+   "w": 34,
+   "h": 34,
+   "ext": "png"
+  },
+  "target5": {
+   "w": 34,
+   "h": 34,
+   "ext": "png"
+  },
+  "helppod": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "flag": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "button": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "button_down": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "button_shoot": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "button_shoot_down": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "hud_health_empty": {
+   "w": 75,
+   "h": 14,
+   "ext": "png"
+  },
+  "hud_health_full": {
+   "w": 74,
+   "h": 14,
+   "ext": "png"
+  },
+  "hud_hyperjump_empty": {
+   "w": 75,
+   "h": 14,
+   "ext": "png"
+  },
+  "hud_hyperjump_full": {
+   "w": 75,
+   "h": 14,
+   "ext": "png"
+  },
+  "hud_distort_empty": {
+   "w": 75,
+   "h": 14,
+   "ext": "png"
+  },
+  "hud_distort_full": {
+   "w": 75,
+   "h": 14,
+   "ext": "png"
+  },
+  "hud_timerift_empty": {
+   "w": 75,
+   "h": 14,
+   "ext": "png"
+  },
+  "hud_timerift_full": {
+   "w": 75,
+   "h": 14,
+   "ext": "png"
+  },
+  "hud_timebreak_empty": {
+   "w": 75,
+   "h": 14,
+   "ext": "png"
+  },
+  "hud_timebreak_full": {
+   "w": 75,
+   "h": 14,
+   "ext": "png"
+  },
+  "hud_ready_empty": {
+   "w": 16,
+   "h": 32,
+   "ext": "png"
+  },
+  "hud_ready_full": {
+   "w": 16,
+   "h": 32,
+   "ext": "png"
+  },
+  "hud_ready_fullready": {
+   "w": 16,
+   "h": 32,
+   "ext": "png"
+  },
+  "hud_portrait1": {
+   "w": 42,
+   "h": 45,
+   "ext": "png"
+  },
+  "hud_portrait2": {
+   "w": 42,
+   "h": 45,
+   "ext": "png"
+  },
+  "hud_portrait3": {
+   "w": 42,
+   "h": 45,
+   "ext": "png"
+  },
+  "hud_portrait4": {
+   "w": 42,
+   "h": 45,
+   "ext": "png"
+  },
+  "hud_portrait5": {
+   "w": 42,
+   "h": 45,
+   "ext": "png"
+  },
+  "sniper_body": {
+   "w": 38,
+   "h": 23,
+   "ext": "png"
+  },
+  "sniper_gun": {
+   "w": 53,
+   "h": 26,
+   "ext": "png"
+  },
+  "drone_body": {
+   "w": 48,
+   "h": 32,
+   "ext": "png"
+  },
+  "drone_gun0": {
+   "w": 24,
+   "h": 18,
+   "ext": "png"
+  },
+  "drone_gun1": {
+   "w": 24,
+   "h": 18,
+   "ext": "png"
+  },
+  "drone_trail": {
+   "w": 59,
+   "h": 20,
+   "ext": "png"
+  },
+  "critter0": {
+   "w": 32,
+   "h": 34,
+   "ext": "png"
+  },
+  "critter1": {
+   "w": 32,
+   "h": 34,
+   "ext": "png"
+  },
+  "critter2": {
+   "w": 32,
+   "h": 34,
+   "ext": "png"
+  },
+  "heli1": {
+   "w": 101,
+   "h": 60,
+   "ext": "png"
+  },
+  "heli1_dead": {
+   "w": 101,
+   "h": 58,
+   "ext": "png"
+  },
+  "heli1_rotor": {
+   "w": 59,
+   "h": 2,
+   "ext": "png"
+  },
+  "heli_tailrotor": {
+   "w": 38,
+   "h": 38,
+   "ext": "png"
+  },
+  "heli_gun": {
+   "w": 35,
+   "h": 19,
+   "ext": "png"
+  },
+  "heli2": {
+   "w": 130,
+   "h": 70,
+   "ext": "png"
+  },
+  "heli2_dead": {
+   "w": 130,
+   "h": 70,
+   "ext": "png"
+  },
+  "heli2_rotor": {
+   "w": 199,
+   "h": 3,
+   "ext": "png"
+  },
+  "heli3": {
+   "w": 203,
+   "h": 93,
+   "ext": "png"
+  },
+  "heli3_dead": {
+   "w": 203,
+   "h": 93,
+   "ext": "png"
+  },
+  "heli3_gun": {
+   "w": 43,
+   "h": 15,
+   "ext": "png"
+  },
+  "bomb": {
+   "w": 32,
+   "h": 16,
+   "ext": "png"
+  },
+  "rocket": {
+   "w": 21,
+   "h": 15,
+   "ext": "png"
+  },
+  "chute": {
+   "w": 123,
+   "h": 90,
+   "ext": "png"
+  },
+  "soldier_chute": {
+   "w": 36,
+   "h": 52,
+   "ext": "png"
+  },
+  "levelcomplete": {
+   "w": 149,
+   "h": 60,
+   "ext": "png"
+  },
+  "hud_heli": {
+   "w": 24,
+   "h": 14,
+   "ext": "png"
+  },
+  "hud_powerup_empty": {
+   "w": 14,
+   "h": 75,
+   "ext": "png"
+  },
+  "hud_powerup_full": {
+   "w": 14,
+   "h": 74,
+   "ext": "png"
+  },
+  "box_health": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_powerup": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_Knife": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_Bow_Arrow": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_Grenade": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_Pistol": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_MachineGun": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_AkimboMac10_s": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_ChainGun": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_Shotgun": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_DoubleShotgun": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_SniperRifle": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_GrenadeLauncher": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_RPG": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_RocketLauncher": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_SeekerLauncher": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_DrunkenLauncher": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_GuidedLauncher": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_FlakCannon": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_ShotgunRockets": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_FlameThrower": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_SparkPlug": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_GooGun": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_Bladerang": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_LaserRifle": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_AutoLaserRifle": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_ShotgunLasers": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_RailGun": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_Anytime": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_AirStrike": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_Taser": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_Soundwaave": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_A-BombLauncher": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "box_BlackHoleGenerator": {
+   "w": 33,
+   "h": 32,
+   "ext": "png"
+  },
+  "rocket_guided": {
+   "w": 21,
+   "h": 15,
+   "ext": "png"
+  },
+  "rocket_drunken": {
+   "w": 21,
+   "h": 15,
+   "ext": "png"
+  },
+  "rocket_seeker": {
+   "w": 21,
+   "h": 15,
+   "ext": "png"
+  },
+  "rpg_shell": {
+   "w": 19,
+   "h": 11,
+   "ext": "png"
+  },
+  "abomb_bullet": {
+   "w": 36,
+   "h": 29,
+   "ext": "png"
+  },
+  "spark": {
+   "w": 10,
+   "h": 10,
+   "ext": "png"
+  },
+  "arrow": {
+   "w": 34,
+   "h": 7,
+   "ext": "png"
+  },
+  "laser": {
+   "w": 32,
+   "h": 16,
+   "ext": "png"
+  },
+  "flak_shot": {
+   "w": 8,
+   "h": 8,
+   "ext": "png"
+  },
+  "anytime_bullet": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "taser_bullet": {
+   "w": 21,
+   "h": 21,
+   "ext": "png"
+  },
+  "goo": {
+   "w": 10,
+   "h": 10,
+   "ext": "png"
+  },
+  "goo_splat0": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "goo_splat1": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "goo_splat2": {
+   "w": 32,
+   "h": 32,
+   "ext": "png"
+  },
+  "blade": {
+   "w": 17,
+   "h": 8,
+   "ext": "png"
+  },
+  "soundwave": {
+   "w": 43,
+   "h": 77,
+   "ext": "png"
+  },
+  "flame": {
+   "w": 62,
+   "h": 62,
+   "ext": "png"
+  },
+  "rail_trail": {
+   "w": 456,
+   "h": 32,
+   "ext": "png"
+  },
+  "blackhole": {
+   "w": 300,
+   "h": 300,
+   "ext": "png"
+  },
+  "purple_boom": {
+   "w": 175,
+   "h": 175,
+   "ext": "png"
+  },
+  "bigboom": {
+   "w": 350,
+   "h": 350,
+   "ext": "png"
+  },
+  "seeker_laser": {
+   "w": 50,
+   "h": 4,
+   "ext": "png"
+  },
+  "nuke_smoke": {
+   "w": 105,
+   "h": 73,
+   "ext": "png"
+  },
+  "nuke_stalk": {
+   "w": 81,
+   "h": 97,
+   "ext": "png"
+  },
+  "nuke_ring": {
+   "w": 99,
+   "h": 62,
+   "ext": "png"
+  },
+  "nuke_top": {
+   "w": 155,
+   "h": 109,
+   "ext": "png"
+  },
+  "bg_canyon": {
+   "w": 452,
+   "h": 322,
+   "ext": "png"
+  },
+  "bg_jungle": {
+   "w": 448,
+   "h": 320,
+   "ext": "png"
+  },
+  "bg_snow": {
+   "w": 448,
+   "h": 320,
+   "ext": "png"
+  },
+  "explosion0": {
+   "w": 160,
+   "h": 120,
+   "ext": "png"
+  },
+  "explosion1": {
+   "w": 160,
+   "h": 120,
+   "ext": "png"
+  },
+  "explosion2": {
+   "w": 50,
+   "h": 47,
+   "ext": "png"
+  },
+  "explosion3": {
+   "w": 50,
+   "h": 49,
+   "ext": "png"
+  },
+  "explosion4": {
+   "w": 63,
+   "h": 53,
+   "ext": "png"
+  },
+  "explosion5": {
+   "w": 76,
+   "h": 63,
+   "ext": "png"
+  },
+  "explosion6": {
+   "w": 86,
+   "h": 73,
+   "ext": "png"
+  },
+  "explosion7": {
+   "w": 96,
+   "h": 82,
+   "ext": "png"
+  },
+  "explosion8": {
+   "w": 105,
+   "h": 89,
+   "ext": "png"
+  },
+  "explosion9": {
+   "w": 105,
+   "h": 94,
+   "ext": "png"
+  },
+  "explosion10": {
+   "w": 105,
+   "h": 99,
+   "ext": "png"
+  },
+  "explosion11": {
+   "w": 108,
+   "h": 103,
+   "ext": "png"
+  },
+  "explosion12": {
+   "w": 108,
+   "h": 106,
+   "ext": "png"
+  },
+  "explosion13": {
+   "w": 109,
+   "h": 110,
+   "ext": "png"
+  },
+  "explosion14": {
+   "w": 109,
+   "h": 111,
+   "ext": "png"
+  },
+  "knife_ani0": {
+   "w": 42,
+   "h": 36,
+   "ext": "png"
+  },
+  "knife_ani1": {
+   "w": 42,
+   "h": 36,
+   "ext": "png"
+  },
+  "knife_ani2": {
+   "w": 42,
+   "h": 36,
+   "ext": "png"
+  },
+  "knife_ani3": {
+   "w": 42,
+   "h": 36,
+   "ext": "png"
+  },
+  "knife_ani4": {
+   "w": 42,
+   "h": 36,
+   "ext": "png"
+  },
+  "knife_ani5": {
+   "w": 42,
+   "h": 36,
+   "ext": "png"
+  },
+  "knife_ani6": {
+   "w": 42,
+   "h": 36,
+   "ext": "png"
+  },
+  "walker_legs0": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_legs1": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_legs2": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_legs3": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_legs4": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_legs5": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_legs6": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_legs7": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_top0": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_top1": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_top2": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_top3": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_top4": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_top5": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "walker_top6": {
+   "w": 32,
+   "h": 40,
+   "ext": "png"
+  },
+  "dying0": {
+   "w": 64,
+   "h": 64,
+   "ext": "png"
+  },
+  "dying1": {
+   "w": 64,
+   "h": 64,
+   "ext": "png"
+  },
+  "dying2": {
+   "w": 64,
+   "h": 64,
+   "ext": "png"
+  },
+  "dying3": {
+   "w": 64,
+   "h": 64,
+   "ext": "png"
+  },
+  "dying4": {
+   "w": 64,
+   "h": 64,
+   "ext": "png"
+  },
+  "dying5": {
+   "w": 64,
+   "h": 64,
+   "ext": "png"
+  },
+  "dying6": {
+   "w": 64,
+   "h": 64,
+   "ext": "png"
+  },
+  "dying7": {
+   "w": 64,
+   "h": 64,
+   "ext": "png"
+  },
+  "dying8": {
+   "w": 64,
+   "h": 64,
+   "ext": "png"
+  },
+  "dying9": {
+   "w": 64,
+   "h": 64,
+   "ext": "png"
+  },
+  "blood0": {
+   "w": 48,
+   "h": 48,
+   "ext": "png"
+  },
+  "blood1": {
+   "w": 48,
+   "h": 48,
+   "ext": "png"
+  },
+  "blood2": {
+   "w": 48,
+   "h": 48,
+   "ext": "png"
+  },
+  "blood3": {
+   "w": 48,
+   "h": 48,
+   "ext": "png"
+  },
+  "blood4": {
+   "w": 48,
+   "h": 48,
+   "ext": "png"
+  },
+  "blood5": {
+   "w": 48,
+   "h": 48,
+   "ext": "png"
+  },
+  "blood6": {
+   "w": 48,
+   "h": 48,
+   "ext": "png"
+  },
+  "blood7": {
+   "w": 48,
+   "h": 48,
+   "ext": "png"
+  },
+  "snowflake0": {
+   "w": 9,
+   "h": 9,
+   "ext": "png"
+  },
+  "snowflake1": {
+   "w": 9,
+   "h": 9,
+   "ext": "png"
+  },
+  "snowflake2": {
+   "w": 9,
+   "h": 9,
+   "ext": "png"
+  },
+  "snowflake3": {
+   "w": 9,
+   "h": 9,
+   "ext": "png"
+  },
+  "snowflake4": {
+   "w": 9,
+   "h": 9,
+   "ext": "png"
+  },
+  "snowflake5": {
+   "w": 9,
+   "h": 9,
+   "ext": "png"
+  },
+  "leaf0": {
+   "w": 18,
+   "h": 18,
+   "ext": "png"
+  },
+  "leaf1": {
+   "w": 18,
+   "h": 18,
+   "ext": "png"
+  },
+  "leaf2": {
+   "w": 18,
+   "h": 18,
+   "ext": "png"
+  },
+  "lense0": {
+   "w": 130,
+   "h": 130,
+   "ext": "png"
+  },
+  "lense1": {
+   "w": 66,
+   "h": 66,
+   "ext": "png"
+  },
+  "lense2": {
+   "w": 66,
+   "h": 66,
+   "ext": "png"
+  },
+  "lense3": {
+   "w": 66,
+   "h": 66,
+   "ext": "png"
+  },
+  "lense4": {
+   "w": 66,
+   "h": 66,
+   "ext": "png"
+  },
+  "lense5": {
+   "w": 6,
+   "h": 6,
+   "ext": "png"
+  },
+  "bg_training": {
+   "w": 448,
+   "h": 320,
+   "ext": "jpg"
+  }
+ },
+ "sfx": [
+  "sABomb",
+  "sAirstrike",
+  "sAirstrikeCall",
+  "sBigExplosion",
+  "sBlackhole",
+  "sBladerang",
+  "sBullet",
+  "sBulletSmall0",
+  "sBulletSmall1",
+  "sBulletSmall2",
+  "sBulletSmall3",
+  "sExplosion",
+  "sFlame",
+  "sGooGun",
+  "sGooHit",
+  "sGrenade",
+  "sHeli",
+  "sHyperJump",
+  "sKnife",
+  "sLaser",
+  "sMetal0",
+  "sMetal1",
+  "sMetal2",
+  "sMetal3",
+  "sPickup",
+  "sPlayerHit",
+  "sRailgun",
+  "sRocketlauncher",
+  "sShotgun",
+  "sSoundwaave",
+  "sSparkplug",
+  "sTaser"
+ ],
+ "music": [
+  "sLevelLoopTraining",
+  "sLevelLoopHardcore",
+  "sLevelLoopJungle",
+  "sLevelLoopEvil",
+  "sMenuLoop",
+  "sLevelSelectLoop",
+  "sIntro",
+  "sEndLevel"
+ ]
+}

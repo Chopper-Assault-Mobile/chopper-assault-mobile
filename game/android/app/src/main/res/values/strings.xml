@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Chopper</string>
+    <string name="title_activity_main">Chopper Assault Mobile</string>
+    <string name="package_name">com.example.chopperassault</string>
+    <string name="custom_url_scheme">com.example.chopperassault</string>
+</resources>
